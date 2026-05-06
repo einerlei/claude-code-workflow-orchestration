@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.2.0] - 2026-05-06
+
+### Added
+- **`## SCOPE CONSTRAINT` section added to all 8 agent system prompts.** Agents now stop and ask the user when completing a task would require touching code outside the stated scope. Triggers cover lint hook rejections, type errors, import issues, failing unrelated tests, and any other pre-existing blockers that would force out-of-scope changes to proceed.
+
 ## [2.1.0] - 2026-04-26
 
 ### BREAKING CHANGES
